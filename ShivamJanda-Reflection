@@ -1,0 +1,296 @@
+# Individual Reflection: AI and Entry-Level Jobs in Canada
+
+**Name:** Shivam Janda
+**Student number:** 
+**Group members:** Ali Fallahtafti, Benjamin Ongom
+**Course:** Essential Tooling for Programmers (CEP146)
+**Project video:** https://youtu.be/z-BBluNMaAA
+---
+
+## Part A: AI Grading Reflection
+
+### A1. AI Model 1: Summary
+**Model used:** Google Gemini
+**Full prompt and response:** (ai-evaluation/ai_model_evaluation_google_gemini.md)
+
+| Category | Score |
+|---|---|
+| Content & Presentation | 21/25 |
+| GitHub Collaboration | 10/25 |
+| AI Evaluation Setup | 10/25 |
+| Reflection Quality | 10/25 |
+| **Total** | **51/100** |
+
+**Main strengths:**
+- Pointed out that coding hiring started dropping before chathpt even came out 
+- Gave practical advice: the four stages (use ai as a tool, human skills, understanding the big picture, networking and showing proof)
+
+**Imrpovement:**
+- Video needs to be cut slightly to under 3:00
+- Make sure repo is puiblic
+
+---
+
+### A2. AI Model 2: Summary
+
+**Model used:** ChatGPT
+**Full prompt and response:** [ai-model-2.md](ai-evaluation/ai_model_evaluation_google_chatgpt.md)
+
+| Category | Score |
+|---|---|
+| Content & Presentation | 15/25 |
+| GitHub Collaboration | 17/25 |
+| AI Evaluation Setup | 13/25 |
+| Reflection Quality | 8/25 |
+| **Total** | **53/100** |
+
+**Main strengths it mentioned:**
+- Relevant and meaningful topic: Ai effect on entry level jobs is timely and focuses on Canada specifically 
+- Evidence of GitHub collaboration: clear folder structure, 18 commits, 5 closed pull requests, a Discussions board, and a README that lists all three members and their roles2 -
+
+**What it said to improve:**
+- Complete the README: add a project summary, key findings, the discussion question, links to both AI evaluations, and sources.
+- Rewrite the reflection in the required structure: cover A1–A5 and B1–B4 with concrete examples, not general statements.
+
+---
+
+### A3. Comparison: What Was Similar? What Was Different?
+ 
+| Category | Gemini | ChatGPT | Difference |
+|---|---|---|---|
+| Content & Presentation | 21/25 | 15/25 | Gemini +6 |
+| GitHub Collaboration | 10/25 | 17/25 | ChatGPT +7 |
+| AI Evaluation Setup | 10/25 | 13/25 | ChatGPT +3 |
+| Reflection Quality | 10/25 | 8/25 | Gemini +2 |
+| **Total** | **51/100** | **53/100** | ChatGPT +2 |
+ 
+| What each AI could actually see | Gemini | ChatGPT |
+|---|---|---|
+| YouTube video (transcript and details) | Yes | No |
+| GitHub repository | No (access error) | Yes |
+
+**Where they agreed:**
+Both agreed that our topic is relevant and important and also both prasied that our critical approach is valid. The ai model appreciated that we didnt blame the ai alone for the few 
+entry level jobs.
+**Where they disagreed:**
+They both disagreed on the content and presentation portion (21 vs 15): Gemini read the video transcript vs Chatgpt which cannot open the video at all. That must have affected the points.
+They also disagreed on the github collaboration. Gemini could not open our repo vs chatgpt could see our folders, commiuts and closed pull requests. As well as the discussion board
+
+**Which feedback was more useful, and why?**
+If you look at the repo information, ChatGPTs feedback is the most useful as it gave us specific fixable problems.
+---
+
+### A4. Do I Agree With the AI's Grade?
+
+**Is the grade fair?**
+No. I do not hink either grade is fair as the final grade because both of these AI did not see theentire project. Gemini gave 10/.25 in three categories and said it oculd not check at all so those grades
+does not make sense. Some critisim was far. Like our video was too long (3:41) and our README was missing the requirments. Those are improvments that we can make easily.
+**What surprised me:**
+The two totals eneded up being 2 points apart even tho the two saw different things.
+**What the AI got wrong, missed, or misunderstood:**
+- Gemini graded three categiroies it cannot access
+- Gemini only detected one speaker in the video
+- ChatGPT cannot open the word document
+- Niether AI did the whole job.
+---
+
+### A5. What Would I Do Differently?
+
+**What I would change based on the feedback:**
+- Time thje video before recording the final version so it stays within the limit
+- Compelte the README file early, so we dont leave it for the last minute and is orgianized
+- Give the AI the actual content instead of the links of stuff.
+**A suggestion I think is NOT worth changing:**
+- Gemini said to confirm the repoository is public and I dont think this was a concern as chatGPT was full able to open it.
+---
+
+## Part B: AI Research Assistance Reflection
+
+### B1. How I Used AI During Research
+
+**AI tools I used:** Claude
+
+**What I used them for:**
+- **Understanding the assignment:** I asked Claude to break the project sheet into step-by-step tasks.
+- **Choosing a topic:** Claude suggested recent AI topics. Our group chose AI and entry-level jobs.
+- **Finding more research:** Claude found 2026 Canadian link that I can look at to add to our research like youth unemployment numbers and a new Statistics Canada study.
+- **Writing the script and slides:** Claude help me figure out how to organize our slides based off our research.
+- **Learning Git and GitHub:** I asked Claude how to create branches, push, and open pull requests.
+- **Writing this reflection:** Claude helped me figure out how to organize my reflection
+
+---
+
+### B2. What Worked Well
+
+**The most useful thing AI did:**
+- Most useful thing that AI did was organize a step by step checklist one by one on how to complete this project, which dastrically organized our project. Another thing the AI did will was
+providing us with links on research that could be benifical to write about.
+---
+
+### B3. What Did Not Work Well
+
+**Example `: AI couldn't access some sources and tools directly**
+- **What happened:** Claude couldn't open some original sources, like the Statistics Canada article, so some numbers came from news articles reporting on the study instead of the study itself. 
+- **What I had to check or fix myself:** I had to find the original sources for our citations, and convert the files to Google formats myself.
+
+---
+
+### B4. Overall Reflection
+
+**How AI changed the way I worked on this project:**
+Overall the Claude made the project must faster and more efficent and organized. It helped me figure out git commands I was not sure about whenever I got stuck. Instead doing all the steps myself, I was able to use
+AI to help me with certain minor stuff to make the project easier.
+
+**What I would do the same or differently next time:**
+Next time, I will test AIs output eariler. For example, instead of giving direct links, just copy and paste the text it self into ai so it can full access and see what I have.
+**The most important thing I learned about AI as a tool:**
+The most important thing I learned about using AI as a tool is that its not perfect. Ai can behave very confident even though its guessing sometimes like how Gemini gave us certain scores for work,
+it was never able to see and the detection of voices. AI can be veryt useful but the reply needfs to be check by me personally.# Individual Reflection: AI and Entry-Level Jobs in Canada
+
+**Name:** Shivam Janda
+**Student number:** 
+**Group members:** Ali Fallahtafti, Benjamin Ongom
+**Course:** Essential Tooling for Programmers (CEP146)
+**Project video:** https://youtu.be/z-BBluNMaAA
+
+---
+
+## Part A: AI Grading Reflection
+
+### A1. AI Model 1: Summary
+**Model used:** Google Gemini
+**Full prompt and response:** (ai-evaluation/ai_model_evaluation_google_gemini.md)
+
+| Category | Score |
+|---|---|
+| Content & Presentation | 21/25 |
+| GitHub Collaboration | 10/25 |
+| AI Evaluation Setup | 10/25 |
+| Reflection Quality | 10/25 |
+| **Total** | **51/100** |
+
+**Main strengths:**
+- Pointed out that coding hiring started dropping before chathpt even came out 
+- Gave practical advice: the four stages (use ai as a tool, human skills, understanding the big picture, networking and showing proof)
+
+**Imrpovement:**
+- Video needs to be cut slightly to under 3:00
+- Make sure repo is puiblic
+
+---
+
+### A2. AI Model 2: Summary
+
+**Model used:** <!-- e.g., Claude Opus 5.5 -->
+**Full prompt and response:** [ai-model-2.md](ai-evaluation/ai-model-2.md)
+
+| Category | Score |
+|---|---|
+| Content & Presentation | 15/25 |
+| GitHub Collaboration | 17/25 |
+| AI Evaluation Setup | 13/25 |
+| Reflection Quality | 8/25 |
+| **Total** | **53/100** |
+
+**Main strengths it mentioned:**
+- Relevant and meaningful topic: Ai effect on entry level jobs is timely and focuses on Canada specifically 
+- Evidence of GitHub collaboration: clear folder structure, 18 commits, 5 closed pull requests, a Discussions board, and a README that lists all three members and their roles2 -
+
+**What it said to improve:**
+- Complete the README: add a project summary, key findings, the discussion question, links to both AI evaluations, and sources.
+- Rewrite the reflection in the required structure: cover A1–A5 and B1–B4 with concrete examples, not general statements.
+
+---
+
+### A3. Comparison: What Was Similar? What Was Different?
+ 
+| Category | Gemini | ChatGPT | Difference |
+|---|---|---|---|
+| Content & Presentation | 21/25 | 15/25 | Gemini +6 |
+| GitHub Collaboration | 10/25 | 17/25 | ChatGPT +7 |
+| AI Evaluation Setup | 10/25 | 13/25 | ChatGPT +3 |
+| Reflection Quality | 10/25 | 8/25 | Gemini +2 |
+| **Total** | **51/100** | **53/100** | ChatGPT +2 |
+ 
+| What each AI could actually see | Gemini | ChatGPT |
+|---|---|---|
+| YouTube video (transcript and details) | Yes | No |
+| GitHub repository | No (access error) | Yes |
+
+**Where they agreed:**
+Both agreed that our topic is relevant and important and also both prasied that our critical approach is valid. The ai model appreciated that we didnt blame the ai alone for the few 
+entry level jobs.
+**Where they disagreed:**
+They both disagreed on the content and presentation portion (21 vs 15): Gemini read the video transcript vs Chatgpt which cannot open the video at all. That must have affected the points.
+They also disagreed on the github collaboration. Gemini could not open our repo vs chatgpt could see our folders, commiuts and closed pull requests. As well as the discussion board
+
+**Which feedback was more useful, and why?**
+If you look at the repo information, ChatGPTs feedback is the most useful as it gave us specific fixable problems.
+---
+
+### A4. Do I Agree With the AI's Grade?
+
+**Is the grade fair?**
+No. I do not hink either grade is fair as the final grade because both of these AI did not see theentire project. Gemini gave 10/.25 in three categories and said it oculd not check at all so those grades
+does not make sense. Some critisim was far. Like our video was too long (3:41) and our README was missing the requirments. Those are improvments that we can make easily.
+**What surprised me:**
+The two totals eneded up being 2 points apart even tho the two saw different things.
+**What the AI got wrong, missed, or misunderstood:**
+- Gemini graded three categiroies it cannot access
+- Gemini only detected one speaker in the video
+- ChatGPT cannot open the word document
+- Niether AI did the whole job.
+---
+
+### A5. What Would I Do Differently?
+
+**What I would change based on the feedback:**
+- Time thje video before recording the final version so it stays within the limit
+- Compelte the README file early, so we dont leave it for the last minute and is orgianized
+- Give the AI the actual content instead of the links of stuff.
+**A suggestion I think is NOT worth changing:**
+- Gemini said to confirm the repoository is public and I dont think this was a concern as chatGPT was full able to open it.
+---
+
+## Part B: AI Research Assistance Reflection
+
+### B1. How I Used AI During Research
+
+**AI tools I used:** Claude
+
+**What I used them for:**
+- **Understanding the assignment:** I asked Claude to break the project sheet into step-by-step tasks.
+- **Choosing a topic:** Claude suggested recent AI topics. Our group chose AI and entry-level jobs.
+- **Finding more research:** Claude found 2026 Canadian link that I can look at to add to our research like youth unemployment numbers and a new Statistics Canada study.
+- **Writing the script and slides:** Claude help me figure out how to organize our slides based off our research.
+- **Learning Git and GitHub:** I asked Claude how to create branches, push, and open pull requests.
+- **Writing this reflection:** Claude helped me figure out how to organize my reflection
+
+---
+
+### B2. What Worked Well
+
+**The most useful thing AI did:**
+- Most useful thing that AI did was organize a step by step checklist one by one on how to complete this project, which dastrically organized our project. Another thing the AI did will was
+providing us with links on research that could be benifical to write about.
+---
+
+### B3. What Did Not Work Well
+
+**Example `: AI couldn't access some sources and tools directly**
+- **What happened:** Claude couldn't open some original sources, like the Statistics Canada article, so some numbers came from news articles reporting on the study instead of the study itself. 
+- **What I had to check or fix myself:** I had to find the original sources for our citations, and convert the files to Google formats myself.
+
+---
+
+### B4. Overall Reflection
+
+**How AI changed the way I worked on this project:**
+Overall the Claude made the project must faster and more efficent and organized. It helped me figure out git commands I was not sure about whenever I got stuck. Instead doing all the steps myself, I was able to use
+AI to help me with certain minor stuff to make the project easier.
+
+**What I would do the same or differently next time:**
+Next time, I will test AIs output eariler. For example, instead of giving direct links, just copy and paste the text it self into ai so it can full access and see what I have.
+**The most important thing I learned about AI as a tool:**
+The most important thing I learned about using AI as a tool is that its not perfect. Ai can behave very confident even though its guessing sometimes like how Gemini gave us certain scores for work,
+it was never able to see and the detection of voices. AI can be veryt useful but the reply needfs to be check by me personally.
